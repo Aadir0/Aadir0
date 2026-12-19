@@ -31,24 +31,6 @@ I'm part of [@NextTechLabAP](https://github.com/NextTechLabAP), and most of what
 
 <br>
 
-## Featured work
-
-### DriftIT
-`Unity` `C#` `Netcode for GameObjects` `Firebase` `Vercel`
-&nbsp;&nbsp;[Repository](https://github.com/Aadir0/DriftIT) &nbsp;·&nbsp; [Live leaderboard](https://drift-it.vercel.app)
-
-### Chase Engine
-`Custom engine` `2D`
-&nbsp;&nbsp;[Repository](https://github.com/Aadir0/Chase-Engine)
-
-<br>
-
-### More projects
-
-[Strange Rooms](https://github.com/Aadir0/Strange-Rooms) &nbsp;·&nbsp; [The Last Train](https://github.com/Aadir0/The-Last-Train) &nbsp;·&nbsp; [Nightmare: A Fairy Tale](https://github.com/Aadir0/Nightmare-A-fairy-tale)
-
-<br>
-
 ## Toolbox
 
 <div align="center">
